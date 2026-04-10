@@ -1,89 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
-
     android:layout_width="match_parent"
-
     android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@color/reddishWhite">
 
-    android:background="reddishWhite"
-
-    android:padding="24dp">
-
-
-
+    <!-- Logo -->
     <ImageView
-
         android:id="@+id/logoImage"
-
         android:layout_width="140dp"
-
         android:layout_height="140dp"
-
-        android:src="logo"
-
+        android:src="@drawable/logo"
         android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:contentDescription="@string/app_logo"
+        android:scaleType="centerInside" />
 
-        android:layout_marginTop="80dp"/>
-
-
-
+    <!-- Username -->
     <EditText
-
-        android:id="@+id/username"
-
+        android:id="@+id/etUsername"
         android:layout_width="match_parent"
-
         android:layout_height="wrap_content"
-
-        android:hint="Username"
-
         android:layout_below="@id/logoImage"
+        android:layout_marginTop="40dp"
+        android:hint="@string/username"
+        android:inputType="textEmailAddress"
+        android:autofillHints="username" />
 
-        android:layout_marginTop="40dp"/>
-
-
-
+    <!-- Password -->
     <EditText
-
-        android:id="@+id/password"
-
+        android:id="@+id/etPassword"
         android:layout_width="match_parent"
-
         android:layout_height="wrap_content"
-
-        android:hint="Password"
-
+        android:layout_below="@id/etUsername"
+        android:layout_marginTop="16dp"
+        android:hint="@string/password"
         android:inputType="textPassword"
+        android:autofillHints="password" />
 
-        android:layout_below="@id/username"
-
-        android:layout_marginTop="20dp"/>
-
+    <!-- Login Button -->
     <Button
-
-        android:id="@+id/loginBtn"
-
+        android:id="@+id/btnLogin"
         android:layout_width="match_parent"
-
         android:layout_height="wrap_content"
+        android:layout_below="@id/etPassword"
+        android:layout_marginTop="24dp"
+        android:text="@string/login" />
 
-        android:text="Login"
-
-        android:layout_below="@id/password"
-
-        android:layout_marginTop="20dp"/>
-
+    <!-- Register Button -->
     <Button
-
-        android:id="@+id/registerBtn"
-
+        android:id="@+id/btnRegister"
         android:layout_width="match_parent"
-
         android:layout_height="wrap_content"
-
-        android:text="Register"
-
-        android:layout_below="@id/loginBtn"
-
-        android:layout_marginTop="10dp"/>
+        android:layout_below="@id/btnLogin"
+        android:layout_marginTop="12dp"
+        android:text="@string/register" />
 
 </RelativeLayout>
